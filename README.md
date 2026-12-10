@@ -106,8 +106,5 @@ npm run dev            # http://localhost:3000
 - [docs/API.md](docs/API.md) — REST API reference
 - [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) — GitHub + Vercel step by step
 
-## Author
-
-**Ismail Saleem** — [github.com/ismail-ilm66](https://github.com/ismail-ilm66)
 
 Dataset: [IBM Telco Customer Churn](https://github.com/IBM/telco-customer-churn-on-icp4d) (Apache License 2.0). Code: MIT License.
